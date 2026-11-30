@@ -383,3 +383,77 @@ nav.nav-desktop a, .nav-dropdown-toggle{ line-height:1.5; }
   color: #ffffff !important;
   transform: translateY(-2px);
 }
+
+
+/* ============================================================
+   CHRISTMAS THEME — PRE ORDER BUTTON
+   Matches the app download button
+   ============================================================ */
+
+#release-listen {
+  position: relative;
+  overflow: visible;
+  padding: 15px 48px 15px 28px;
+
+  border: 7px solid transparent;
+  border-radius: 12px;
+  background:
+    linear-gradient(#a5001b, #a5001b) padding-box,
+    repeating-linear-gradient(
+      45deg,
+      #ffffff 0px,
+      #ffffff 9px,
+      #c90024 9px,
+      #c90024 18px
+    ) border-box;
+
+  color: #ffffff !important;
+  font-weight: 800;
+  font-size: 0.82rem;
+  letter-spacing: 0.12em;
+  text-shadow: 0 1px 2px rgba(0,0,0,0.45);
+  box-shadow: 0 4px 14px rgba(0,0,0,0.35);
+}
+
+/* Santa hat */
+#release-listen::before {
+  content: "";
+  position: absolute;
+  top: -27px;
+  right: -9px;
+  width: 29px;
+  height: 29px;
+  background: #d00024;
+  clip-path: polygon(0 100%, 100% 0, 83% 100%);
+  transform: rotate(12deg);
+  filter: drop-shadow(1px 2px 2px rgba(0,0,0,0.4));
+}
+
+/* White fur brim and pom-pom */
+#release-listen::after {
+  content: "";
+  position: absolute;
+  top: -8px;
+  right: -13px;
+  width: 23px;
+  height: 9px;
+  background: #ffffff;
+  border-radius: 8px;
+  transform: rotate(20deg);
+  box-shadow: 12px -17px 0 -1px #ffffff;
+}
+
+/* Hover */
+#release-listen:hover {
+  background:
+    linear-gradient(#7e0015, #7e0015) padding-box,
+    repeating-linear-gradient(
+      45deg,
+      #ffffff 0px,
+      #ffffff 9px,
+      #c90024 9px,
+      #c90024 18px
+    ) border-box;
+  color: #ffffff !important;
+  transform: translateY(-2px);
+}
