@@ -309,55 +309,77 @@
 nav.nav-desktop a, .nav-dropdown-toggle{ line-height:1.5; }
 .nav-dropdown{ display:flex; align-items:center; }
 
-
 /* ============================================================
-   AYG CHRISTMAS APP DOWNLOAD BUTTON
+   AYG CHRISTMAS APP DOWNLOAD BUTTON — REFINED
    ============================================================ */
 
 #hero-primary-cta {
   position: relative;
   overflow: visible;
-  padding-right: 48px;
-  background: repeating-linear-gradient(
-    45deg,
-    #c90024 0px,
-    #c90024 10px,
-    #ffffff 10px,
-    #ffffff 20px
-  );
-  color: #8b0018;
-  border: 2px solid #ffffff;
-  border-radius: 8px;
+  padding: 15px 48px 15px 28px;
+
+  /* Candy-cane striped border with solid red center */
+  border: 7px solid transparent;
+  border-radius: 12px;
+  background:
+    linear-gradient(#a5001b, #a5001b) padding-box,
+    repeating-linear-gradient(
+      45deg,
+      #ffffff 0px,
+      #ffffff 9px,
+      #c90024 9px,
+      #c90024 18px
+    ) border-box;
+
+  /* Clear, readable lettering */
+  color: #ffffff !important;
   font-weight: 800;
-  text-shadow: 0 1px 0 rgba(255,255,255,0.5);
-  box-shadow:
-    0 4px 12px rgba(0,0,0,0.35),
-    inset 0 0 8px rgba(255,255,255,0.35);
+  font-size: 0.82rem;
+  letter-spacing: 0.12em;
+  text-shadow: 0 1px 2px rgba(0,0,0,0.45);
+
+  box-shadow: 0 4px 14px rgba(0,0,0,0.35);
 }
 
-/* Santa sitting on the upper-right corner */
-#hero-primary-cta::after {
-  content: "🎅";
+/* Santa hat — no Santa face */
+#hero-primary-cta::before {
+  content: "";
   position: absolute;
-  top: -23px;
-  right: -13px;
-  font-size: 34px;
-  line-height: 1;
-  z-index: 5;
-  filter: drop-shadow(0 2px 2px rgba(0,0,0,0.4));
-  pointer-events: none;
+  top: -27px;
+  right: -9px;
+  width: 29px;
+  height: 29px;
+  background: #d00024;
+  clip-path: polygon(0 100%, 100% 0, 83% 100%);
+  transform: rotate(12deg);
+  filter: drop-shadow(1px 2px 2px rgba(0,0,0,0.4));
 }
 
-/* Keep the Christmas appearance when hovering */
+/* White fur brim and pom-pom */
+#hero-primary-cta::after {
+  content: "";
+  position: absolute;
+  top: -8px;
+  right: -13px;
+  width: 23px;
+  height: 9px;
+  background: #ffffff;
+  border-radius: 8px;
+  transform: rotate(20deg);
+  box-shadow: 12px -17px 0 -1px #ffffff;
+}
+
+/* Hover */
 #hero-primary-cta:hover {
-  background: repeating-linear-gradient(
-    45deg,
-    #a9001d 0px,
-    #a9001d 10px,
-    #fff 10px,
-    #fff 20px
-  );
-  border-color: #ffffff;
-  color: #700014;
+  background:
+    linear-gradient(#7e0015, #7e0015) padding-box,
+    repeating-linear-gradient(
+      45deg,
+      #ffffff 0px,
+      #ffffff 9px,
+      #c90024 9px,
+      #c90024 18px
+    ) border-box;
+  color: #ffffff !important;
   transform: translateY(-2px);
 }
