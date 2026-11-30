@@ -308,3 +308,56 @@
 }
 nav.nav-desktop a, .nav-dropdown-toggle{ line-height:1.5; }
 .nav-dropdown{ display:flex; align-items:center; }
+
+
+/* ============================================================
+   AYG CHRISTMAS APP DOWNLOAD BUTTON
+   ============================================================ */
+
+#hero-primary-cta {
+  position: relative;
+  overflow: visible;
+  padding-right: 48px;
+  background: repeating-linear-gradient(
+    45deg,
+    #c90024 0px,
+    #c90024 10px,
+    #ffffff 10px,
+    #ffffff 20px
+  );
+  color: #8b0018;
+  border: 2px solid #ffffff;
+  border-radius: 8px;
+  font-weight: 800;
+  text-shadow: 0 1px 0 rgba(255,255,255,0.5);
+  box-shadow:
+    0 4px 12px rgba(0,0,0,0.35),
+    inset 0 0 8px rgba(255,255,255,0.35);
+}
+
+/* Santa sitting on the upper-right corner */
+#hero-primary-cta::after {
+  content: "🎅";
+  position: absolute;
+  top: -23px;
+  right: -13px;
+  font-size: 34px;
+  line-height: 1;
+  z-index: 5;
+  filter: drop-shadow(0 2px 2px rgba(0,0,0,0.4));
+  pointer-events: none;
+}
+
+/* Keep the Christmas appearance when hovering */
+#hero-primary-cta:hover {
+  background: repeating-linear-gradient(
+    45deg,
+    #a9001d 0px,
+    #a9001d 10px,
+    #fff 10px,
+    #fff 20px
+  );
+  border-color: #ffffff;
+  color: #700014;
+  transform: translateY(-2px);
+}
