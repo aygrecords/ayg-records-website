@@ -239,7 +239,31 @@ if (data.video) {
 
   video.load();
 
-  https://aygrecords.netlify.app/
+  mediaHost.replaceChildren(video);
+
+function startHeroVideo() {
+  if (document.visibilityState !== 'visible') return;
+  if (video.readyState < 2) return;
+
+  if (video.paused) {
+    var playback = video.play();
+
+    if (playback && playback.catch) {
+      playback.catch(function(error) {
+        console.warn('AYG hero playback failed:', error);
+      });
+    }
+  }
+}
+
+video.addEventListener('loadeddata', startHeroVideo);
+video.addEventListener('canplay', startHeroVideo);
+
+document.addEventListener('visibilitychange', startHeroVideo);
+window.addEventListener('pageshow', startHeroVideo);
+
+video.load();
+startHeroVideo();
 
 } else if (data.photo) {
   var image = $('hero-media-img');
