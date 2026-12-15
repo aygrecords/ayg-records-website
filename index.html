@@ -1,4 +1,5 @@
 <!DOCTYPE html>
+
 <html lang="en">
 <head>
     <!-- Other head elements -->
@@ -20,23 +21,11 @@
 <!-- ============================================================
      HERO
      ============================================================ -->
+
 <header class="hero">
-<div class="hero-photo" id="hero-media">
-  <video
-    id="hero-video"
-    autoplay
-    muted
-    loop
-    playsinline
-    preload="auto"
-    poster="/assets/images/hero-lil-rashee.png"
-  >
-    <source
-      src="/assets/uploads/ayg-hero-video-cropped-16x9.mp4"
-      type="video/mp4"
-    >
-  </video>
-</div>
+  <div class="hero-photo" id="hero-media">
+    <img id="hero-media-img" src="assets/images/hero-lil-rashee.png" alt="">
+  </div>
   <div class="hero-grain" aria-hidden="true"></div>
   <div class="hero-vignette" aria-hidden="true"></div>
   <span class="hero-photo-tag" id="hero-photo-credit">Lil Rashee — @lilrashee</span>
@@ -46,28 +35,29 @@
       <img src="/assets/images/ayg-logo.png" alt="AYG Records" onerror="this.outerHTML='<span class=&quot;logo-fallback&quot;>AYG</span>'">
     </a>
 
-    <nav class="nav-desktop" aria-label="primary">
-      <a href="/" class="active">Home</a>
-      <a href="https://aygrecords.bandcamp.com/" target="_blank" rel="noopener">Music</a>
-      <div class="nav-dropdown">
-        <button class="nav-dropdown-toggle" aria-haspopup="true" aria-expanded="false">Artists <span class="caret" aria-hidden="true"></span></button>
-        <div class="nav-dropdown-menu">
-          <a href="/lil-rashee.html">Lil Rashee</a>
-        </div>
-      </div>
-      <a href="/documentary.html">About</a>
-      <a href="/merch.html">Merch</a>
-    </nav>
-
-    <div class="nav-social">
-      <a href="https://www.instagram.com/aygrecordsllc" aria-label="AYG Records on Instagram" target="_blank" rel="noopener">
-        <svg viewBox="0 0 24 24"><path d="M12 2c2.7 0 3 0 4.1.06 1.1.05 1.8.22 2.4.46.65.25 1.2.6 1.75 1.14.5.5.85 1.1 1.1 1.75.25.6.4 1.3.46 2.4.06 1.1.06 1.4.06 4.1s0 3-.06 4.1c-.05 1.1-.22 1.8-.46 2.4a4.9 4.9 0 0 1-1.14 1.75 4.9 4.9 0 0 1-1.75 1.1c-.6.25-1.3.4-2.4.46-1.1.06-1.4.06-4.1.06s-3 0-4.1-.06c-1.1-.05-1.8-.22-2.4-.46a4.9 4.9 0 0 1-1.75-1.14 4.9 4.9 0 0 1-1.1-1.75c-.25-.6-.4-1.3-.46-2.4C2 15 2 14.7 2 12s0-3 .06-4.1c.05-1.1.22-1.8.46-2.4.25-.65.6-1.2 1.14-1.75A4.9 4.9 0 0 1 5.4 2.6c.6-.25 1.3-.4 2.4-.46C8.9 2.06 9.2 2 12 2zm0 5a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0 8.2a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4zm5.2-8.4a1.2 1.2 0 1 1-2.4 0 1.2 1.2 0 0 1 2.4 0z"/></svg>
-      </a>
+<nav class="nav-desktop" aria-label="primary">
+  <a href="/" class="active">Home</a>
+  <a href="https://aygrecords.bandcamp.com/" target="_blank" rel="noopener">Music</a>
+  <div class="nav-dropdown">
+    <button class="nav-dropdown-toggle" aria-haspopup="true" aria-expanded="false">Artists <span class="caret" aria-hidden="true"></span></button>
+    <div class="nav-dropdown-menu">
+      <a href="/lil-rashee.html">Lil Rashee</a>
     </div>
+  </div>
+  <a href="/documentary.html">About</a>
+  <a href="/merch.html">Merch</a>
+</nav>
 
-    <button class="nav-toggle" id="nav-toggle" aria-label="Open menu" aria-expanded="false">
-      <span></span><span></span><span></span>
-    </button>
+<div class="nav-social">
+  <a href="https://www.instagram.com/aygrecordsllc" aria-label="AYG Records on Instagram" target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24"><path d="M12 2c2.7 0 3 0 4.1.06 1.1.05 1.8.22 2.4.46.65.25 1.2.6 1.75 1.14.5.5.85 1.1 1.1 1.75.25.6.4 1.3.46 2.4.06 1.1.06 1.4.06 4.1s0 3-.06 4.1c-.05 1.1-.22 1.8-.46 2.4a4.9 4.9 0 0 1-1.14 1.75 4.9 4.9 0 0 1-1.75 1.1c-.6.25-1.3.4-2.4.46-1.1.06-1.4.06-4.1.06s-3 0-4.1-.06c-1.1-.05-1.8-.22-2.4-.46a4.9 4.9 0 0 1-1.75-1.14 4.9 4.9 0 0 1-1.1-1.75c-.25-.6-.4-1.3-.46-2.4C2 15 2 14.7 2 12s0-3 .06-4.1c.05-1.1.22-1.8.46-2.4.25-.65.6-1.2 1.14-1.75A4.9 4.9 0 0 1 5.4 2.6c.6-.25 1.3-.4 2.4-.46C8.9 2.06 9.2 2 12 2zm0 5a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0 8.2a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4zm5.2-8.4a1.2 1.2 0 1 1-2.4 0 1.2 1.2 0 0 1 2.4 0z"/></svg>
+  </a>
+</div>
+
+<button class="nav-toggle" id="nav-toggle" aria-label="Open menu" aria-expanded="false">
+  <span></span><span></span><span></span>
+</button>
+
   </div>
 
   <div class="hero-body">
@@ -78,9 +68,10 @@
       <div class="btn-row">
         <a href="/assets/uploads/ayg-records-app.apk" download="AYG-Records-App.apk" class="btn btn-primary" id="hero-primary-cta">AYG Independent Startup Gift — Get the App</a>
 
-        <a href="#story" class="btn btn-secondary" id="hero-secondary-cta">Explore AYG</a>
-      </div>
-    </div>
+    <a href="#story" class="btn btn-secondary" id="hero-secondary-cta">Explore AYG</a>
+  </div>
+</div>
+
   </div>
 
   <div class="scroll-cue"><span class="line"></span> Scroll</div>
@@ -101,6 +92,7 @@
   <!-- ============================================================
        FEATURED RELEASE
        ============================================================ -->
+
   <section class="section" id="music">
     <div class="wrap section-grid">
       <div class="media">
@@ -123,6 +115,7 @@
   <!-- ============================================================
        AYG STORY
        ============================================================ -->
+
   <section class="section" id="story">
     <div class="wrap">
       <div class="section-grid reverse" id="story-grid" style="display:none;">
@@ -138,13 +131,14 @@
         </div>
       </div>
 
-      <div class="story-copy-solo" id="story-solo">
-        <p class="eyebrow accent" id="story-eyebrow-solo">THE AYG STORY</p>
-        <h2 id="story-headline-solo">Two days ago,<br>this was just a closet.</h2>
-        <p id="story-body-solo">AYG is an independent label building its own creative infrastructure — music, artists, performance, apparel — one piece at a time.</p>
-        <a href="/studio.html" class="btn btn-secondary" id="story-cta-solo" style="margin-top:8px;">See the Story &rarr;</a>
-      </div>
-    </div>
+  <div class="story-copy-solo" id="story-solo">
+    <p class="eyebrow accent" id="story-eyebrow-solo">THE AYG STORY</p>
+    <h2 id="story-headline-solo">Two days ago,<br>this was just a closet.</h2>
+    <p id="story-body-solo">AYG is an independent label building its own creative infrastructure — music, artists, performance, apparel — one piece at a time.</p>
+    <a href="/studio.html" class="btn btn-secondary" id="story-cta-solo" style="margin-top:8px;">See the Story &rarr;</a>
+  </div>
+</div>
+
   </section>
 
 </main>
@@ -165,6 +159,7 @@
      back silently to the markup already in the page if a fetch
      fails, so nothing ever renders empty.
      ============================================================ -->
+
 <script>
 (function(){
   // These YAML files are flat lists of quoted scalar fields (Decap
