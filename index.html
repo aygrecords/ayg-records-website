@@ -209,20 +209,51 @@
     else { $('hero-photo-credit').style.display = 'none'; }
 
     var mediaHost = $('hero-media');
-    if (data.video) {
-      mediaHost.innerHTML = '';
-      var video = document.createElement('video');
-      video.autoplay = true; video.muted = true; video.loop = true; video.playsInline = true;
-      if (data.photo) video.poster = data.photo;
-      var source = document.createElement('source');
-      source.src = data.video; source.type = 'video/mp4';
-      video.appendChild(source);
-      mediaHost.appendChild(video);
-      video.load();
-      video.play().catch(function(){});
-    } else if (data.photo) {
-      $('hero-media-img').src = data.photo;
-    }
+
+if (data.video) {
+  var video = document.createElement('video');
+
+  video.autoplay = true;
+  video.muted = true;
+  video.defaultMuted = true;
+  video.loop = true;
+  video.playsInline = true;
+  video.preload = 'auto';
+
+  video.setAttribute('autoplay', '');
+  video.setAttribute('muted', '');
+  video.setAttribute('loop', '');
+  video.setAttribute('playsinline', '');
+
+  if (data.photo) {
+    video.poster = data.photo;
+  }
+
+  video.src = data.video;
+
+  video.addEventListener('error', function() {
+    console.error('AYG hero video error:', video.error);
+  });
+
+  mediaHost.replaceChildren(video);
+
+  video.load();
+
+  var playback = video.play();
+
+  if (playback && playback.catch) {
+    playback.catch(function(error) {
+      console.warn('AYG hero autoplay issue:', error);
+    });
+  }
+
+} else if (data.photo) {
+  var image = $('hero-media-img');
+
+  if (image) {
+    image.src = data.photo;
+  }
+}
   });
 
   // ---------- FEATURED RELEASE ----------
