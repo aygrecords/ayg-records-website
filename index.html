@@ -21,9 +21,22 @@
      HERO
      ============================================================ -->
 <header class="hero">
-  <div class="hero-photo" id="hero-media">
-    <img id="hero-media-img" src="assets/images/hero-lil-rashee.png" alt="">
-  </div>
+<div class="hero-photo" id="hero-media">
+  <video
+    id="hero-video"
+    autoplay
+    muted
+    loop
+    playsinline
+    preload="auto"
+    poster="/assets/images/hero-lil-rashee.png"
+  >
+    <source
+      src="/assets/uploads/ayg-hero-video-cropped-16x9.mp4"
+      type="video/mp4"
+    >
+  </video>
+</div>
   <div class="hero-grain" aria-hidden="true"></div>
   <div class="hero-vignette" aria-hidden="true"></div>
   <span class="hero-photo-tag" id="hero-photo-credit">Lil Rashee — @lilrashee</span>
